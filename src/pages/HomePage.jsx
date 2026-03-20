@@ -18,7 +18,12 @@ export default function HomePage() {
       {movies.map((movie) => (
         <div key={movie.id} className="col-md-4">
           <div className="card h-100 shadow-sm border-0">
-            <img src={movie.image} className="card-img-top" alt={movie.title} />
+            <img
+              src={`http://localhost:3000/img/${movie.image}`}
+              className="card-img-top"
+              alt={movie.title}
+              to={`/movies/${movie.id}`}
+            />
             <div className="card-body">
               <h5>{movie.title}</h5>
               <Link
